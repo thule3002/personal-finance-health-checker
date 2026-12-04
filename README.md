@@ -9,7 +9,7 @@
 ![Regex](https://img.shields.io/badge/Regex-F9E6AC?style=for-the-badge)
 ![Google Colab](https://img.shields.io/badge/Colab-FADADD?style=for-the-badge&logo=googlecolab&logoColor=333333)
 
-🎓 BMIS 331 • Gonzaga University
+Gonzaga University
 
 [Explore the notebook](finance_health_checker.ipynb) · [Try the sample data](sample_transactions.csv)
 

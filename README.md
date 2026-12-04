@@ -1,27 +1,79 @@
-# Personal Finance Health Checker
+<div align="center">
 
-A Python-based financial analytics project developed for BMIS 331 at Gonzaga University, with AI assistance during development.
+# 💸 Personal Finance Health Checker
 
-## Overview
-This tool automates credit card statement analysis by extracting transactions, classifying expenses using regular expressions, summarizing spending, comparing totals against a budget, and displaying a bar chart.
+### ✨ Making sense of money, one transaction at a time.
 
-## Features
-- CSV input and text-based Chase-style PDF parsing using pdfplumber
-- Rule-based expense categorization
-- Spending totals by category and separate positive transaction totals
-- Configurable budget and overspending risk messages
-- Matplotlib spending visualization
+![Python](https://img.shields.io/badge/Python-B9D9EB?style=for-the-badge&logo=python&logoColor=243B53)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-E8DDF5?style=for-the-badge)
+![Regex](https://img.shields.io/badge/Regex-F9E6AC?style=for-the-badge)
+![Google Colab](https://img.shields.io/badge/Colab-FADADD?style=for-the-badge&logo=googlecolab&logoColor=333333)
 
-## Try the project
-1. Download or clone this repository.
-2. Open `finance_health_checker.ipynb` in Jupyter or Colab and run the cells. In Colab, upload `sample_transactions.csv` first.
-3. When prompted, enter `sample_transactions.csv`, accept the default budget of $1,500, and enter `y` to display the chart.
+🎓 BMIS 331 • Gonzaga University
 
-## Example results (synthetic data)
-The included fictional dataset contains nine transactions, $1,055 in gross spending and $200 in positive transactions. Spending is approximately 70.3% of the default budget. These figures are illustrative, not personal financial records.
+[Explore the notebook](finance_health_checker.ipynb) · [Try the sample data](sample_transactions.csv)
 
-## Limitations
-The PDF parser targets a specific statement layout and does not support scanned PDFs or all banks. CSV amounts must be negative for expenses and positive for credits. Positive amounts are grouped together, not independently identified as refunds or payments. Categories are keyword-based and may require review. Use a positive budget and a statement covering the intended budget period.
+</div>
 
-## Privacy
-Original saved notebook outputs and personal metadata were removed. The example CSV is synthetic. No actual bank statements are included.
+## 🌷 A little about this project
+
+As a Finance and Business Analytics student, I wanted to bring my interests in personal finance and programming together. I built this Python tool to turn everyday credit card statements into meaningful insights, with AI assistance during development.
+
+Instead of manually sorting transactions, I can see where money goes, compare spending with a budget, and identify potential overspending.
+
+## 📊 A look at the results
+
+| Transactions processed | Spending categories | Budget used in demo |
+| :---: | :---: | :---: |
+| **69** | **8** | **52.4%** |
+
+<div align="center">
+
+<img src="assets/spending-results.svg" alt="Original Matplotlib spending by category chart" width="750">
+
+*Original project visualization from my Colab notebook.*
+
+</div>
+
+### 💰 Budget check
+
+In the supplied project demo, the tool analyzed $2,620.71 in spending against a $5,000 budget and returned a low overspending risk message. The chart shows the same category totals as the original notebook.
+
+## 🪄 How it works
+
+| Step | What happens |
+| --- | --- |
+| 📂 **Import** | Read CSV or text-based Chase-style PDF statements |
+| 🧹 **Process** | Extract transaction details and clean the input |
+| 🏷️ **Categorize** | Use keyword rules and regular expressions |
+| 💵 **Analyze** | Compare spending against a user-defined budget |
+| 📈 **Visualize** | Display spending by category using Matplotlib |
+
+## 🚀 Try it yourself
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/thule3002/personal-finance-health-checker/blob/main/finance_health_checker.ipynb)
+
+1. Open the notebook in Colab or Jupyter.
+2. Download and upload the included `sample_transactions.csv`.
+3. Run the notebook, enter the filename, and choose a budget.
+4. Enter `y` to display the spending chart.
+
+For local use, install dependencies with `pip install -r requirements.txt`.
+
+## 🧠 What I learned
+
+This project brought together financial analysis, data cleaning, rule-based classification, Python programming, and data visualization. It also gave me experience using AI as a coding assistant.
+
+## 🔒 A note on privacy and limitations
+
+The repository includes synthetic sample transactions and aggregate project results only; original bank statements and saved personal notebook outputs are not included. PDF parsing is designed for a specific statement layout, and keyword-based categories may need review. CSV expenses use negative amounts and credits use positive amounts.
+
+---
+
+<div align="center">
+
+**Built with curiosity, Python, and a love for finance. 💗**
+
+[GitHub profile](https://github.com/thule3002)
+
+</div>

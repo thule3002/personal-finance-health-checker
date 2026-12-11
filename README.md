@@ -74,6 +74,6 @@ The repository includes synthetic sample transactions and aggregate project resu
 
 **Built with curiosity, Python, and a love for finance. 💗**
 
-[GitHub profile](https://github.com/thule3002)
+[Spokane Housing Market Analysis](https://github.com/thule3002/spokane-housing-market-analysis) · [Enigma 2.0 Portfolio](https://github.com/thule3002/enigma-portfolio-optimization) · [Costco WACC](https://github.com/thule3002/costco-wacc-analysis) · [Back to my GitHub](https://github.com/thule3002)
 
 </div>
